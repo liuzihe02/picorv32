@@ -1,6 +1,6 @@
 # GB3 RISC-V Project
 
-This is a design document containing brief background and implementation plan for the GB3 RISC-V Project. For detailed technical background on microarchitecture and details of `picorv32`, please refer to the [technical deep dive](guide/guide.pdf) that Zach maintains.
+This is a design document containing brief background and implementation plan for the GB3 RISC-V Project. For detailed technical background on microarchitecture and details of `picorv32`, please refer to the [technical deep dive](guide/guide.pdf) that Zach wrote (no longer maintained, contact author for updated ver).
 
 ## Tips
 
@@ -28,7 +28,7 @@ Tier 1 Files
 | `picosoc/benchmarks.c` | benchmark suite |
 | `picosoc/benchmarks.h` | benchmark suite header file. |
 
-Ideally also get it to read the [technical deep dive](guide/guide.tex)
+Ideally also get it to read the [technical deep dive](guide/guide.pdf)
 
 Tier 2 Files
 

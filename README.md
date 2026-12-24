@@ -12,7 +12,7 @@ We used the `iCE40UP5K`, compiled with `oss-cad-suite` and `rv32im` ISA. Competi
 
 Refer to the [README-GB3](/README-GB3.md) file for our implementation plan, and the technical guide [pdf](/guide/guide.pdf) for deep-dive on microarchitecture and technical background.
 
-> The technical guide tex pdf is a snapshot from the end of the project and is no longer maintained, so parts of it may be outdated. The author maintains an updated version of these CPU notes in his private notes. For a newer version, please contact him, [@liuzihe02](https://github.com/liuzihe02).
+> The technical guide ([PDF](/guide/guide.pdf), [LaTeX source](/guide/guide.tex)) is a snapshot from the end of the project and is no longer maintained, so parts of it may be outdated. The author maintains an updated version of these CPU notes in his private notes. For a newer version, please contact him, [@liuzihe02](https://github.com/liuzihe02).
 
 ## Core Files
 

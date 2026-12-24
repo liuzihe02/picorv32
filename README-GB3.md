@@ -28,7 +28,7 @@ Tier 1 Files
 | `picosoc/benchmarks.c` | benchmark suite |
 | `picosoc/benchmarks.h` | benchmark suite header file. |
 
-Ideally also get it to read the [technical deep dive](guide/guide.pdf)
+Ideally also get it to read the [technical deep dive](guide/guide.tex)
 
 Tier 2 Files
 
